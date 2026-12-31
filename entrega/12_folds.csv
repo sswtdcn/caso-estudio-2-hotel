@@ -1,5 +1,0 @@
-"fold","inicio_validacion","fin_validacion_exclusivo","n_entrenamiento","positivos_entrenamiento","n_validacion","positivos_validacion","purgados_por_maduracion","ultima_etiqueta_entrenamiento","prevalencia_validacion_pct"
-"Fold_1","2015-11-01","2016-01-01",9161,187,3380,95,256,"2015-10-31",2.81065088757396
-"Fold_2","2016-01-01","2016-04-01",12390,287,6861,331,407,"2015-12-31",4.82436962541903
-"Fold_3","2016-04-01","2016-07-01",19221,616,9711,212,437,"2016-03-31",2.18309133971785
-"Fold_4","2016-07-01","2016-09-01",28890,822,6114,98,479,"2016-06-30",1.60287863918875
