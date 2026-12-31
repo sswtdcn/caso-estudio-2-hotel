@@ -1,0 +1,33 @@
+ETAPA 11 - RANDOM FOREST PROBABILISTICO
+Matrices raw de etapa 05. Cuatro folds comunes. Sin reequilibrio.
+500 arboles en todas las configuraciones y ajuste final; bootstrap con reemplazo, Gini.
+mtry depende del numero de columnas de entrenamiento: raiz(p), p/3, p/2, redondeados.
+min.node.size=5 o 15 es el minimo para intentar dividir, no el minimo de hoja.
+Probabilidad = promedio de probabilidades por arbol. Sin calibracion externa.
+OOB Brier es diagnostico interno, no criterio de seleccion ni estimacion temporal independiente.
+Seleccion por log-loss medio. PR-AUC=average precision; umbral 0.5 provisional; costo NA.
+SD descriptiva entre folds. No se consulta calibracion, politica ni test.
+ranger: 0.18.0
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20 ranger_0.18.0    shape_1.4.6.1    Matrix_1.7-5     lattice_0.22-9  
+ [6] e1071_1.7-17     rpart_4.1.27     splines_4.6.1    LiblineaR_2.50-2 iterators_1.0.14
+[11] foreach_1.5.2    grid_4.6.1       proxy_0.4-29     class_7.3-23     compiler_4.6.1  
+[16] tools_4.6.1      Rcpp_1.1.2       survival_3.8-6   FNN_1.1.4.1      glmnet_5.2      

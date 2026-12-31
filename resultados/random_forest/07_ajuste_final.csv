@@ -1,0 +1,2 @@
+"configuracion","regla_mtry","mtry","min_nodo","arboles","n_ajuste","brier_oob","semilla"
+"RF_raiz_n5","raiz",6,5,500,38250,0.0223067860694849,2031
