@@ -1,0 +1,5 @@
+"fold","n_entrenamiento","n_validacion","columnas","predictores_constantes","faltantes_entrenamiento","faltantes_validacion","niveles_no_vistos_validacion"
+"Fold_1",9161,3380,31,0,0,0,3531
+"Fold_2",12390,6861,34,0,0,0,6864
+"Fold_3",19221,9711,38,0,0,0,9613
+"Fold_4",28890,6114,41,0,0,0,0

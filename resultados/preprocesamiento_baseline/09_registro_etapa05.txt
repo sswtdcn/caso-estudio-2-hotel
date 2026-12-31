@@ -1,0 +1,33 @@
+ETAPA 05 - PREPROCESAMIENTO Y BASELINE
+Se utilizaron exclusivamente las filas de ajuste; sin consultar calibracion, politica ni test.
+Imputacion numerica por mediana de entrenamiento; categorias faltantes observadas como nivel.
+Nivel nuevo se asigna a referencia mas frecuente del entrenamiento; registrar y monitorear.
+Dummies con referencia; se descartan columnas constantes aprendidas en entrenamiento.
+Matrices raw y escaladas: z-score solo en numericas, dummies 0/1.
+No se eliminan reservas ni se reequilibran clases. Balanceo eventual solo en entrenamiento.
+Baseline constante por prevalencia de cada entrenamiento; clase con umbral 0.5 provisional.
+PR-AUC por average precision con empates agrupados; log-loss natural, epsilon 1e-15.
+Precision indefinida cuando no hay alertas: NA. Costo pendiente de fijar politica y costos.
+SD y SE entre folds son descriptivos; no constituyen intervalos de confianza formales.
+El preprocesador final no participa en validacion cruzada. No se ajustan modelos en esta etapa.
+OOF agrupado secundario: probabilidades constantes diferentes por periodo pueden alterar AUC.
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1 tools_4.6.1   

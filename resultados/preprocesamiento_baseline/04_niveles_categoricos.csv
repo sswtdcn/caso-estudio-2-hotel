@@ -1,0 +1,161 @@
+"fold","variable","nivel","referencia"
+"Fold_1","hotel","City Hotel",TRUE
+"Fold_1","hotel","Resort Hotel",FALSE
+"Fold_1","arrival_date_month","September",TRUE
+"Fold_1","arrival_date_month","October",FALSE
+"Fold_1","arrival_date_month","August",FALSE
+"Fold_1","arrival_date_month","July",FALSE
+"Fold_1","meal","BB",TRUE
+"Fold_1","meal","HB",FALSE
+"Fold_1","meal","SC",FALSE
+"Fold_1","meal","FB",FALSE
+"Fold_1","market_segment","Online TA",TRUE
+"Fold_1","market_segment","Offline TA/TO",FALSE
+"Fold_1","market_segment","Groups",FALSE
+"Fold_1","market_segment","Direct",FALSE
+"Fold_1","market_segment","Corporate",FALSE
+"Fold_1","market_segment","Complementary",FALSE
+"Fold_1","distribution_channel","TA/TO",TRUE
+"Fold_1","distribution_channel","Direct",FALSE
+"Fold_1","distribution_channel","Corporate",FALSE
+"Fold_1","distribution_channel","GDS",FALSE
+"Fold_1","distribution_channel","Undefined",FALSE
+"Fold_1","is_repeated_guest","0",TRUE
+"Fold_1","is_repeated_guest","1",FALSE
+"Fold_1","reserved_room_type","A",TRUE
+"Fold_1","reserved_room_type","D",FALSE
+"Fold_1","reserved_room_type","E",FALSE
+"Fold_1","reserved_room_type","F",FALSE
+"Fold_1","reserved_room_type","G",FALSE
+"Fold_1","reserved_room_type","C",FALSE
+"Fold_1","reserved_room_type","B",FALSE
+"Fold_1","reserved_room_type","H",FALSE
+"Fold_1","customer_type","Transient",TRUE
+"Fold_1","customer_type","Transient-Party",FALSE
+"Fold_1","customer_type","Contract",FALSE
+"Fold_1","customer_type","Group",FALSE
+"Fold_2","hotel","City Hotel",TRUE
+"Fold_2","hotel","Resort Hotel",FALSE
+"Fold_2","arrival_date_month","October",TRUE
+"Fold_2","arrival_date_month","September",FALSE
+"Fold_2","arrival_date_month","August",FALSE
+"Fold_2","arrival_date_month","November",FALSE
+"Fold_2","arrival_date_month","July",FALSE
+"Fold_2","arrival_date_month","December",FALSE
+"Fold_2","meal","BB",TRUE
+"Fold_2","meal","HB",FALSE
+"Fold_2","meal","SC",FALSE
+"Fold_2","meal","FB",FALSE
+"Fold_2","meal","Undefined",FALSE
+"Fold_2","market_segment","Online TA",TRUE
+"Fold_2","market_segment","Offline TA/TO",FALSE
+"Fold_2","market_segment","Groups",FALSE
+"Fold_2","market_segment","Direct",FALSE
+"Fold_2","market_segment","Corporate",FALSE
+"Fold_2","market_segment","Complementary",FALSE
+"Fold_2","distribution_channel","TA/TO",TRUE
+"Fold_2","distribution_channel","Direct",FALSE
+"Fold_2","distribution_channel","Corporate",FALSE
+"Fold_2","distribution_channel","GDS",FALSE
+"Fold_2","distribution_channel","Undefined",FALSE
+"Fold_2","is_repeated_guest","0",TRUE
+"Fold_2","is_repeated_guest","1",FALSE
+"Fold_2","reserved_room_type","A",TRUE
+"Fold_2","reserved_room_type","D",FALSE
+"Fold_2","reserved_room_type","E",FALSE
+"Fold_2","reserved_room_type","F",FALSE
+"Fold_2","reserved_room_type","B",FALSE
+"Fold_2","reserved_room_type","G",FALSE
+"Fold_2","reserved_room_type","C",FALSE
+"Fold_2","reserved_room_type","H",FALSE
+"Fold_2","customer_type","Transient",TRUE
+"Fold_2","customer_type","Transient-Party",FALSE
+"Fold_2","customer_type","Contract",FALSE
+"Fold_2","customer_type","Group",FALSE
+"Fold_3","hotel","City Hotel",TRUE
+"Fold_3","hotel","Resort Hotel",FALSE
+"Fold_3","arrival_date_month","October",TRUE
+"Fold_3","arrival_date_month","September",FALSE
+"Fold_3","arrival_date_month","March",FALSE
+"Fold_3","arrival_date_month","February",FALSE
+"Fold_3","arrival_date_month","August",FALSE
+"Fold_3","arrival_date_month","December",FALSE
+"Fold_3","arrival_date_month","November",FALSE
+"Fold_3","arrival_date_month","July",FALSE
+"Fold_3","arrival_date_month","January",FALSE
+"Fold_3","meal","BB",TRUE
+"Fold_3","meal","HB",FALSE
+"Fold_3","meal","SC",FALSE
+"Fold_3","meal","Undefined",FALSE
+"Fold_3","meal","FB",FALSE
+"Fold_3","market_segment","Online TA",TRUE
+"Fold_3","market_segment","Offline TA/TO",FALSE
+"Fold_3","market_segment","Groups",FALSE
+"Fold_3","market_segment","Direct",FALSE
+"Fold_3","market_segment","Corporate",FALSE
+"Fold_3","market_segment","Complementary",FALSE
+"Fold_3","market_segment","Aviation",FALSE
+"Fold_3","distribution_channel","TA/TO",TRUE
+"Fold_3","distribution_channel","Direct",FALSE
+"Fold_3","distribution_channel","Corporate",FALSE
+"Fold_3","distribution_channel","GDS",FALSE
+"Fold_3","distribution_channel","Undefined",FALSE
+"Fold_3","is_repeated_guest","0",TRUE
+"Fold_3","is_repeated_guest","1",FALSE
+"Fold_3","reserved_room_type","A",TRUE
+"Fold_3","reserved_room_type","D",FALSE
+"Fold_3","reserved_room_type","E",FALSE
+"Fold_3","reserved_room_type","F",FALSE
+"Fold_3","reserved_room_type","B",FALSE
+"Fold_3","reserved_room_type","G",FALSE
+"Fold_3","reserved_room_type","C",FALSE
+"Fold_3","reserved_room_type","H",FALSE
+"Fold_3","customer_type","Transient",TRUE
+"Fold_3","customer_type","Transient-Party",FALSE
+"Fold_3","customer_type","Contract",FALSE
+"Fold_3","customer_type","Group",FALSE
+"Fold_4","hotel","City Hotel",TRUE
+"Fold_4","hotel","Resort Hotel",FALSE
+"Fold_4","arrival_date_month","May",TRUE
+"Fold_4","arrival_date_month","April",FALSE
+"Fold_4","arrival_date_month","March",FALSE
+"Fold_4","arrival_date_month","October",FALSE
+"Fold_4","arrival_date_month","September",FALSE
+"Fold_4","arrival_date_month","June",FALSE
+"Fold_4","arrival_date_month","February",FALSE
+"Fold_4","arrival_date_month","August",FALSE
+"Fold_4","arrival_date_month","December",FALSE
+"Fold_4","arrival_date_month","November",FALSE
+"Fold_4","arrival_date_month","July",FALSE
+"Fold_4","arrival_date_month","January",FALSE
+"Fold_4","meal","BB",TRUE
+"Fold_4","meal","HB",FALSE
+"Fold_4","meal","SC",FALSE
+"Fold_4","meal","Undefined",FALSE
+"Fold_4","meal","FB",FALSE
+"Fold_4","market_segment","Online TA",TRUE
+"Fold_4","market_segment","Offline TA/TO",FALSE
+"Fold_4","market_segment","Groups",FALSE
+"Fold_4","market_segment","Direct",FALSE
+"Fold_4","market_segment","Corporate",FALSE
+"Fold_4","market_segment","Complementary",FALSE
+"Fold_4","market_segment","Aviation",FALSE
+"Fold_4","distribution_channel","TA/TO",TRUE
+"Fold_4","distribution_channel","Direct",FALSE
+"Fold_4","distribution_channel","Corporate",FALSE
+"Fold_4","distribution_channel","GDS",FALSE
+"Fold_4","distribution_channel","Undefined",FALSE
+"Fold_4","is_repeated_guest","0",TRUE
+"Fold_4","is_repeated_guest","1",FALSE
+"Fold_4","reserved_room_type","A",TRUE
+"Fold_4","reserved_room_type","D",FALSE
+"Fold_4","reserved_room_type","E",FALSE
+"Fold_4","reserved_room_type","F",FALSE
+"Fold_4","reserved_room_type","G",FALSE
+"Fold_4","reserved_room_type","B",FALSE
+"Fold_4","reserved_room_type","C",FALSE
+"Fold_4","reserved_room_type","H",FALSE
+"Fold_4","customer_type","Transient",TRUE
+"Fold_4","customer_type","Transient-Party",FALSE
+"Fold_4","customer_type","Contract",FALSE
+"Fold_4","customer_type","Group",FALSE

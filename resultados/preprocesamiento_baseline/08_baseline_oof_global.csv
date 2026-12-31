@@ -1,0 +1,2 @@
+"n","positivos","prevalencia","roc_auc","pr_auc","log_loss","brier","precision","recall","f1","especificidad","accuracy","tp","fp","fn","tn","costo"
+26066,736,0.0282360162664007,0.426104094431762,0.0252484111082963,0.130363150004713,0.0275314735840299,NA,0,0,1,0.971763983733599,0,0,736,25330,NA
