@@ -1,0 +1,38 @@
+ETAPA 17 - INTERPRETACION POSTERIOR AL TEST
+No se cambia ni reentrena ningun modelo, calibrador, umbral, cupo o costo. Test: solo agregacion de predicciones guardadas.
+El KNN seleccionado en politica no reduce costo en test. No se recomienda desplegar la politica automatizada bajo los supuestos principales.
+La referencia sin intervencion tiene menor costo observado; el intervalo bootstrap descriptivo incluye cero.
+Discriminacion moderada, recall muy bajo; todas las acciones de test corresponden al hotel urbano.
+La prevalencia cambia entre ajuste, calibracion, politica y test; cambio de prevalencia no demuestra por si solo cambio causal ni concept drift.
+La importancia por permutacion usa 1000 filas aleatorias de politica, 2 repeticiones, semillas derivadas de 2026; no consulta test.
+Las dummies de una variable se permutan juntas; delta positivo significa aumento de log-loss; rango entre repeticiones no es intervalo de confianza.
+Es un diagnostico exploratorio del modelo fijo; muestra pequena y eventos raros, predictores correlacionados y combinaciones artificiales pueden distorsionar el ranking. No causalidad ni seleccion de variables.
+Sensibilidad de costos y cupos recuperada de politica (no optimizada en test). Costos relativos simulados, no efecto causal de contactar.
+Monitoreo propuesto: por mes y hotel, prevalencia con etiquetas maduras, PR-AUC, log-loss, calibracion, recall, precision, costo y cobertura/cupo; revisar datos faltantes, niveles nuevos y distribuciones de predictores.
+Antes de desplegar: validar prospectivamente en nuevas reservas, comprobar disponibilidad de variables al corte, definir costos y eficacia de contacto con el hotel; si se redisenia, usar otro test.
+Limitaciones: dos hoteles, 2015-2017, elegibilidad retrospectiva, sin identificadores de cliente/reserva ni historial completo, dataset conocido previamente.
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20    ranger_0.18.0       shape_1.4.6.1       Matrix_1.7-5       
+ [5] lattice_0.22-9      e1071_1.7-17        rpart_4.1.27        splines_4.6.1      
+ [9] LiblineaR_2.50-2    iterators_1.0.14    foreach_1.5.2       grid_4.6.1         
+[13] data.table_1.18.6.1 proxy_0.4-29        class_7.3-23        compiler_4.6.1     
+[17] xgboost_3.2.1.1     tools_4.6.1         Rcpp_1.1.2          survival_3.8-6     
+[21] FNN_1.1.4.1         jsonlite_2.0.0      glmnet_5.2         
