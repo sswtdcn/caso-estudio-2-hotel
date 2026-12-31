@@ -1,0 +1,2 @@
+"n","costo_sistema","costo_baseline","mejora_costo","mejora_por_1000","reduccion_pct","delta_roc_auc","delta_pr_auc","mejora_log_loss","mejora_brier"
+15843,2851,2840,-11,-0.694312945780467,-0.387323943661972,0.0783613080242493,0.00846330936794406,-0.00183396332643425,-0.000155121898322709

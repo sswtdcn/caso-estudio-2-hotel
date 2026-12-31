@@ -1,0 +1,34 @@
+ETAPA 09 - SVM RADIAL
+LIBSVM C-classification, kernel RBF exp(-gamma*distancia^2); sin pesos ni remuestreo.
+Grilla C: 0.1, 1; gamma: 0.01, 0.1. Seleccion por log-loss media; empate: menor C y gamma.
+Platt interno monotonico con penalizacion numerica 1e-6 sobre pendiente estandarizada.
+Dos ventanas internas por fechas (50% y 75% de dias), con purga de etiquetas no maduras y preprocesamiento propio.
+Score orientado por primera clase del nombre de decision.values y control de signo contra prediccion del motor, sin usar etiquetas de validacion.
+Se transfiere Platt interno al modelo reajustado en todo entrenamiento; puede haber cambio de escala de scores.
+Bloque de calibracion externo, politica y test no evaluados. Umbral 0.5 provisional. Costo NA.
+SD entre folds descriptiva. OOF de seleccion no constituye evaluacion independiente.
+Seleccion: SVM_radial_C0.1_G0.1
+e1071: 1.7.17
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20 shape_1.4.6.1    Matrix_1.7-5     lattice_0.22-9   e1071_1.7-17    
+ [6] splines_4.6.1    LiblineaR_2.50-2 iterators_1.0.14 foreach_1.5.2    grid_4.6.1      
+[11] proxy_0.4-29     class_7.3-23     compiler_4.6.1   tools_4.6.1      Rcpp_1.1.2      
+[16] survival_3.8-6   FNN_1.1.4.1      glmnet_5.2      
