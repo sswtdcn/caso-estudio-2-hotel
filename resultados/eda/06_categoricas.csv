@@ -1,0 +1,46 @@
+"variable","grupo","n","positivos","negativos","prevalencia_pct","baja_frecuencia"
+"hotel","City Hotel",23710,741,22969,3.12526360185576,FALSE
+"hotel","Resort Hotel",14540,233,14307,1.60247592847318,FALSE
+"arrival_date_month","April",3196,67,3129,2.09637046307885,FALSE
+"arrival_date_month","August",5166,97,5069,1.87766163375919,FALSE
+"arrival_date_month","December",1742,39,1703,2.23880597014925,FALSE
+"arrival_date_month","February",2332,165,2167,7.07547169811321,FALSE
+"arrival_date_month","January",1393,67,1326,4.80976310122039,FALSE
+"arrival_date_month","July",4466,108,4358,2.41827138378863,FALSE
+"arrival_date_month","June",3075,61,3014,1.98373983739837,FALSE
+"arrival_date_month","March",3092,97,2995,3.13712807244502,FALSE
+"arrival_date_month","May",3415,78,3337,2.28404099560761,FALSE
+"arrival_date_month","November",1659,61,1598,3.67691380349608,FALSE
+"arrival_date_month","October",2990,45,2945,1.50501672240803,FALSE
+"arrival_date_month","September",5724,89,5635,1.55485674353599,FALSE
+"meal","BB",29748,824,28924,2.7699341132177,FALSE
+"meal","FB",249,4,245,1.60642570281124,FALSE
+"meal","HB",5406,44,5362,0.813910469848317,FALSE
+"meal","SC",2419,102,2317,4.21661843737081,FALSE
+"meal","Undefined",428,0,428,0,FALSE
+"market_segment","Aviation",57,6,51,10.5263157894737,FALSE
+"market_segment","Complementary",246,15,231,6.09756097560976,FALSE
+"market_segment","Corporate",2222,97,2125,4.36543654365437,FALSE
+"market_segment","Direct",4339,220,4119,5.07029269416916,FALSE
+"market_segment","Groups",4276,50,4226,1.16931711880262,FALSE
+"market_segment","Offline TA/TO",10173,156,10017,1.53347095252138,FALSE
+"market_segment","Online TA",16937,430,16507,2.53882033417961,FALSE
+"distribution_channel","Corporate",2417,105,2312,4.3442283822921,FALSE
+"distribution_channel","Direct",5130,241,4889,4.69785575048733,FALSE
+"distribution_channel","GDS",38,1,37,2.63157894736842,FALSE
+"distribution_channel","TA/TO",30664,627,30037,2.04474302113227,FALSE
+"distribution_channel","Undefined",1,0,1,0,TRUE
+"is_repeated_guest","0",37398,951,36447,2.54291673351516,FALSE
+"is_repeated_guest","1",852,23,829,2.69953051643192,FALSE
+"reserved_room_type","A",27031,707,26324,2.61551551921867,FALSE
+"reserved_room_type","B",554,22,532,3.97111913357401,FALSE
+"reserved_room_type","C",295,6,289,2.03389830508475,FALSE
+"reserved_room_type","D",6437,139,6298,2.1593910206618,FALSE
+"reserved_room_type","E",2171,57,2114,2.62551819438047,FALSE
+"reserved_room_type","F",938,24,914,2.55863539445629,FALSE
+"reserved_room_type","G",645,12,633,1.86046511627907,FALSE
+"reserved_room_type","H",179,7,172,3.91061452513966,FALSE
+"customer_type","Contract",2091,33,2058,1.57819225251076,FALSE
+"customer_type","Group",200,2,198,1,FALSE
+"customer_type","Transient",24336,734,23602,3.01610782380013,FALSE
+"customer_type","Transient-Party",11623,205,11418,1.76374430009464,FALSE

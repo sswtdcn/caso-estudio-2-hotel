@@ -1,0 +1,40 @@
+ETAPA 18 - EVIDENCIA PARA ENTREGA
+01: validacion temporal OOF; medias no ponderadas de 4 folds. SD descriptiva. PR-AUC = average precision.
+Precision media solo en folds con predicciones positivas; NA significa indefinida, no cero.
+Costo OOF diagnostico: suma de FP + 10*FN, umbral 0.5 sin cupo. No comparar directamente con el costo de otro periodo.
+02: bloque de politica, seleccion de variante y regla por costo; resultados de seleccion, no test independiente.
+03 a 07: comparacion politica-test, resultados congelados, incertidumbre bootstrap descriptiva y subgrupos.
+08 y 09: uso y restricciones de cupo obtenidos de decisiones guardadas; sin nuevas predicciones.
+10: importancia exploratoria en politica, no causalidad, dos permutaciones por variable.
+15: calibradores diagnosticados en su ajuste; 16: evaluacion en politica; 17 y 18: sensibilidad previa al test.
+Costos relativos supuestos; no son ahorro monetario ni efecto causal de intervenir.
+No implementar automaticamente KNN bajo escenario principal si el costo test supera el baseline.
+No se reentrena ni se cambia el sistema; no se selecciona ninguna alternativa usando test.
+Versiones corresponden al entorno de exportacion; registros anteriores documentan las sesiones de entrenamiento.
+Semilla: 2026
+MD5 sistema: d8a5943b5ceb6270d86e5d4ebda570d1
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20    ranger_0.18.0       shape_1.4.6.1       Matrix_1.7-5       
+ [5] lattice_0.22-9      e1071_1.7-17        rpart_4.1.27        splines_4.6.1      
+ [9] LiblineaR_2.50-2    iterators_1.0.14    foreach_1.5.2       grid_4.6.1         
+[13] data.table_1.18.6.1 proxy_0.4-29        class_7.3-23        compiler_4.6.1     
+[17] xgboost_3.2.1.1     tools_4.6.1         Rcpp_1.1.2          survival_3.8-6     
+[21] FNN_1.1.4.1         jsonlite_2.0.0      glmnet_5.2         

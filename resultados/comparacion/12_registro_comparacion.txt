@@ -1,0 +1,32 @@
+ETAPA 13 - COMPARACION TEMPORAL PAREADA
+8 referencias/candidatos, 4 folds comunes, 26066 filas OOF por modelo, 736 positivas.
+Se verifican IDs, etiquetas, folds, configuraciones y metricas frente a exportaciones anteriores.
+PR-AUC = average precision, empates agrupados. Log-loss natural, epsilon 1e-15.
+Resumen principal: promedio no ponderado de folds. Precision NA sin alertas; se informa n valido.
+SD/SE y diferencias pareadas son descriptivos: folds temporales dependientes, seleccion previa de hiperparametros.
+OOF global secundario: mezcla periodos y escalas de score; no equivale a media de folds.
+Curvas ROC y PR por fold, sin promediar curvas incompatibles. No son resultados de test.
+Costos ilustrativos al umbral 0.5: C_FP=1, C_FN=1,5,10,20. No son datos del hotel.
+Costo de tabla principal pendiente de politica por costos/capacidad. No se elige sistema final.
+No se reentrena ni se leen datos de calibracion, politica o test. Sin evaluacion nueva de balanceo.
+MD5 preprocesamiento: bca9186331ecfb2fd54cb75680bd9df6
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1 tools_4.6.1   
