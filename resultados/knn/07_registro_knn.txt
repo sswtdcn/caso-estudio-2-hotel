@@ -1,0 +1,34 @@
+ETAPA 07 - KNN
+Solo matrices escaladas de etapa 05; mismos cuatro folds, sin reequilibrio ni escala adicional.
+Distancia euclidea, voto uniforme, busqueda exacta FNN. Se incluyen todos los empates en la frontera k.
+Tolerancia de distancia: 1e-10 * max(1, distancia de corte). Se amplia busqueda cuando faltan empatados.
+Grilla original de Grupo 8 mas 101 y 201. Dos variantes: voto crudo y suavizado hacia prevalencia de entrenamiento.
+Suavizado: (positivos vecinos + 10 * prevalencia entrenamiento)/(vecinos efectivos + 10). No es calibracion final.
+Seleccion: minimo log-loss medio; empate exacto, mayor k y luego voto crudo. SD descriptiva entre folds.
+PR-AUC = average precision con empates agrupados. Umbral 0.5 provisional; costo NA.
+El modelo KNN conserva matriz y etiquetas de ajuste final; no se predice calibracion, politica ni test.
+Seleccion: KNN_201_suavizada
+FNN: 1.1.4.1
+MD5 preprocesamiento: bca9186331ecfb2fd54cb75680bd9df6
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.1   Matrix_1.7-5     tools_4.6.1      survival_3.8-6   Rcpp_1.1.2      
+ [6] splines_4.6.1    codetools_0.2-20 grid_4.6.1       iterators_1.0.14 foreach_1.5.2   
+[11] FNN_1.1.4.1      shape_1.4.6.1    glmnet_5.2       lattice_0.22-9  
