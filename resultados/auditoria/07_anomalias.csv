@@ -1,0 +1,6 @@
+"control","valor","unidad","decision"
+"Cero ocupantes (conteos completos)",180,"filas","Registrar; no excluir automaticamente"
+"Cero noches",715,"filas","Registrar; no excluir automaticamente"
+"ADR minimo",-6.38,"importe por noche","Registrar; no excluir automaticamente"
+"ADR maximo",5400,"importe por noche","Registrar; no excluir automaticamente"
+"Adultos maximo",55,"personas","Registrar; no excluir automaticamente"
