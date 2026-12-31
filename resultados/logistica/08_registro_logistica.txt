@@ -1,0 +1,37 @@
+ETAPA 06 - REGRESION LOGISTICA
+Clasica (glm.fit binomial logit) y Ridge (glmnet alpha=0). Grilla de 15 lambdas.
+Solo matrices de ajuste de etapa 05. Sin reequilibrio. Sin lectura de calibracion, politica o test.
+Mismos folds e IDs que baseline. Dummies sin escala adicional. Intercepto no penalizado.
+Alerta GLM: no convergencia, frontera, alias, advertencias o max abs beta > 20; no es prueba formal de separacion.
+GLM con alerta se reporta, pero no puede seleccionarse; revisar diagnosticos.
+Seleccion por log-loss media de cuatro folds entre candidatos estables; empates: clasica, luego mayor lambda.
+PR-AUC = average precision agrupando empates. Umbral 0.5 provisional. Costo sin definir (NA).
+SD entre folds descriptiva; resultados de seleccion no son evaluacion independiente.
+Modelo de familia reajustado solo en ajuste final; aun no es sistema final del proyecto.
+Odds ratios descriptivos y condicionales, no causales; numericas por DE de ajuste, dummy vs referencia.
+Seleccion: Ridge_10 lambda: 0.00610540229658533
+glmnet: 5.2
+Revision 06.1: controles thresh y maxit compatibles con la API instalada; valores sin cambios.
+MD5 preprocesamiento: bca9186331ecfb2fd54cb75680bd9df6
+
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Chile.utf8  LC_CTYPE=Spanish_Chile.utf8    LC_MONETARY=Spanish_Chile.utf8
+[4] LC_NUMERIC=C                   LC_TIME=Spanish_Chile.utf8    
+
+time zone: America/Santiago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.1   Matrix_1.7-5     tools_4.6.1      survival_3.8-6   Rcpp_1.1.2      
+ [6] splines_4.6.1    codetools_0.2-20 grid_4.6.1       iterators_1.0.14 foreach_1.5.2   
+[11] shape_1.4.6.1    glmnet_5.2       lattice_0.22-9  
